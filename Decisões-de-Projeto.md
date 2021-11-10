@@ -1,4 +1,4 @@
-## Decisões de projeto
+##3. Decisões de projeto
 
 Nesta seção são discutidas as decisões de projeto que foram tomadas com base nos requisitos definidos na seção 2.
 
