@@ -63,3 +63,13 @@ Para esta ferramenta os seguintes requisitos funcionais foram definidos:
 * **RF26** - Analisar Tarefas Executadas - Como Process Executor quero analisar as tarefas executadas pelos participantes no decorrer da avaliação;
 
 * **RF27** - Adicionar Colaborador do Projeto - Como Process Executor quero adicionar um pesquisador como colaborador do projeto de avaliação;
+
+### 2.2 Requisitos Não-Funcionais
+
+* **RNF01** - O sistema deve prover acesso as suas funcionalidades de acordo com a autenticação;
+
+* **RNF02** - O sistema deve ser implementado fazendo uso da linguagem de programação orientada a objetos;
+
+* **RNF03** - O sistema deve obedecer a arquitetura que evite acoplamento;
+
+* **RNF04** - O sistema deve possuir design responsivo.
