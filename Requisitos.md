@@ -1,9 +1,9 @@
-## 1. Requisitos
+## 2. Requisitos
 
 Nesta seção serão apresentados os requisitos da Ferramenta de Apoio ao _Usa-DSL Process_. Requisitos Funcionais apresentados na
-subseção **1.1** e os Requisitos Não-Funcionais apresentados na subseção **1.2**.
+subseção **2.1** e os Requisitos Não-Funcionais apresentados na subseção **2.2**.
 
-### 1.1 Requisitos Funcionais
+### 2.1 Requisitos Funcionais
 
 Os requisitos funcionais da proposta de ferramenta foram definidos com base nas atividades do ciclo de vida do Usa-DSL Process
 ***
