@@ -66,6 +66,9 @@ Para esta ferramenta os seguintes requisitos funcionais foram definidos:
 
 ### 2.2 Requisitos Não-Funcionais
 
+***
+Foram definidos os seguintes requisitos não-funcionais para a ferramenta: 
+
 * **RNF01** - O sistema deve prover acesso as suas funcionalidades de acordo com a autenticação;
 
 * **RNF02** - O sistema deve ser implementado fazendo uso da linguagem de programação orientada a objetos;
