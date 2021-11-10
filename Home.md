@@ -4,4 +4,4 @@
 
 ### 2. [Requisitos](https://github.com/allanpedroso/USA-DSL-Process-Tool/wiki/Requisitos)
 
-### 2. [Decisões de projeto](https://github.com/allanpedroso/USA-DSL-Process-Tool/wiki/Decis%C3%B5es-de-Projeto)
+### 3. [Decisões de projeto](https://github.com/allanpedroso/USA-DSL-Process-Tool/wiki/Decis%C3%B5es-de-Projeto)
